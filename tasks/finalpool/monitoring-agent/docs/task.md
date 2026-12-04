@@ -1,0 +1,3 @@
+# Task: monitoring-agent
+
+Implemented task included in the final pool.
